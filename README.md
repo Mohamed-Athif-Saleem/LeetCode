@@ -15,6 +15,7 @@
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0189-rotate-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
 | ------- |
@@ -31,4 +32,8 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0268-missing-number) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
