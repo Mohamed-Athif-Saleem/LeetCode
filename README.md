@@ -11,6 +11,7 @@
 | ------- |
 | [0189-rotate-array](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0268-missing-number) |
+| [1688-count-of-matches-in-tournament](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/1688-count-of-matches-in-tournament) |
 ## Two Pointers
 |  |
 | ------- |
@@ -36,4 +37,8 @@
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+## Simulation
+|  |
+| ------- |
+| [1688-count-of-matches-in-tournament](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/1688-count-of-matches-in-tournament) |
 <!---LeetCode Topics End-->
