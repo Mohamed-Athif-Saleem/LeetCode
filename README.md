@@ -17,6 +17,7 @@
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0189-rotate-array) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
@@ -38,6 +39,7 @@
 ## String
 |  |
 | ------- |
+| [0345-reverse-vowels-of-a-string](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
