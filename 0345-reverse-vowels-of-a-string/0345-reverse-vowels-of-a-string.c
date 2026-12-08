@@ -10,13 +10,9 @@ char* reverseVowels(char* s) {
     int r = strlen(s) - 1;
 
     while (l < r) {
-        if (!isVowel(s[l])) {
-            l++;
-        }
+        if (!isVowel(s[l])) l++;
 
-        if (!isVowel(s[r])) {
-            r--;
-        }
+        if (!isVowel(s[r])) r--;
 
         if (isVowel(s[l])&&isVowel(s[r])) {
             char temp = s[l];
