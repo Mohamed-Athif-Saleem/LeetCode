@@ -18,6 +18,7 @@
 | ------- |
 | [0189-rotate-array](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0189-rotate-array) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0392-is-subsequence) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
@@ -40,9 +41,14 @@
 |  |
 | ------- |
 | [0345-reverse-vowels-of-a-string](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0392-is-subsequence) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
 | [1688-count-of-matches-in-tournament](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/1688-count-of-matches-in-tournament) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
