@@ -4,7 +4,7 @@ bool isSubsequence(char* s, char* t) {
     
     while(t[b]!='\0'){
         if(t[b]==s[a]){a++; b++;}
-        else if(t[b]!=s[a]){b++;} 
+        else b++; 
     }
     return (strlen(s)==a);
 }
