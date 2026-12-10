@@ -19,6 +19,7 @@
 | [0189-rotate-array](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0189-rotate-array) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0392-is-subsequence) |
+| [0844-backspace-string-compare](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0844-backspace-string-compare) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
@@ -42,13 +43,19 @@
 | ------- |
 | [0345-reverse-vowels-of-a-string](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0392-is-subsequence) |
+| [0844-backspace-string-compare](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0844-backspace-string-compare) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1688-count-of-matches-in-tournament](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/1688-count-of-matches-in-tournament) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0392-is-subsequence) |
+## Stack
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
