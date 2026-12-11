@@ -19,6 +19,7 @@
 | [0189-rotate-array](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0189-rotate-array) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0392-is-subsequence) |
+| [0680-valid-palindrome-ii](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0844-backspace-string-compare) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
@@ -43,6 +44,7 @@
 | ------- |
 | [0345-reverse-vowels-of-a-string](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0392-is-subsequence) |
+| [0680-valid-palindrome-ii](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0844-backspace-string-compare) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
@@ -58,4 +60,8 @@
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0844-backspace-string-compare) |
+## Greedy
+|  |
+| ------- |
+| [0680-valid-palindrome-ii](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0680-valid-palindrome-ii) |
 <!---LeetCode Topics End-->
