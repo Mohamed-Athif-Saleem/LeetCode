@@ -7,6 +7,7 @@
 | [0189-rotate-array](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Math
 |  |
 | ------- |
@@ -64,4 +65,12 @@
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0680-valid-palindrome-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3898-find-the-degree-of-each-vertex) |
+## Matrix
+|  |
+| ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3898-find-the-degree-of-each-vertex) |
 <!---LeetCode Topics End-->
