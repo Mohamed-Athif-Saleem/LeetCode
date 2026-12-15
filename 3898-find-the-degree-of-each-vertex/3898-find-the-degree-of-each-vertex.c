@@ -1,6 +1,3 @@
-/**
- * Note: The returned array must be malloced, assume caller calls free().
- */
 int* findDegrees(int** matrix, int matrixSize, int* matrixColSize, int* returnSize) {
     int* result=(int*)malloc(matrixSize * sizeof(int));
     for(int i=0;i<matrixSize;i++){
