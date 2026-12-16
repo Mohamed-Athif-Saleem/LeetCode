@@ -7,6 +7,7 @@
 | [0189-rotate-array](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Math
 |  |
@@ -40,6 +41,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0268-missing-number) |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0747-largest-number-at-least-twice-of-others) |
 ## String
 |  |
 | ------- |
