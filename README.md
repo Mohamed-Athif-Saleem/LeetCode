@@ -9,6 +9,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [1920-build-array-from-permutation](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/1920-build-array-from-permutation) |
+| [3467-transform-array-by-parity](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3467-transform-array-by-parity) |
 | [3668-restore-finishing-order](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3668-restore-finishing-order) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Math
@@ -45,6 +46,7 @@
 | ------- |
 | [0268-missing-number](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0268-missing-number) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [3467-transform-array-by-parity](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3467-transform-array-by-parity) |
 ## String
 |  |
 | ------- |
@@ -79,4 +81,8 @@
 |  |
 | ------- |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3898-find-the-degree-of-each-vertex) |
+## Counting
+|  |
+| ------- |
+| [3467-transform-array-by-parity](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3467-transform-array-by-parity) |
 <!---LeetCode Topics End-->
