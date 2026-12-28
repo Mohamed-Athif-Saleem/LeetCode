@@ -8,6 +8,7 @@
 | [0268-missing-number](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0905-sort-array-by-parity](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0905-sort-array-by-parity) |
 | [1920-build-array-from-permutation](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [3467-transform-array-by-parity](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3467-transform-array-by-parity) |
 | [3668-restore-finishing-order](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3668-restore-finishing-order) |
@@ -28,6 +29,7 @@
 | [0392-is-subsequence](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0844-backspace-string-compare) |
+| [0905-sort-array-by-parity](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0905-sort-array-by-parity) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
@@ -48,6 +50,7 @@
 | ------- |
 | [0268-missing-number](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0268-missing-number) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0905-sort-array-by-parity](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/0905-sort-array-by-parity) |
 | [3467-transform-array-by-parity](https://github.com/Mohamed-Athif-Saleem/LeetCode/tree/master/3467-transform-array-by-parity) |
 ## String
 |  |
